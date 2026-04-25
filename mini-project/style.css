@@ -1,0 +1,25 @@
+body {
+  font-family: Arial;
+}
+
+.card {
+  width: 200px;
+  padding: 20px;
+  border: 1px solid black;
+  margin: 50px;
+}
+
+.card h2 {
+  color: blue;
+}
+
+.card p {
+  color: green;
+}
+
+button {
+  padding: 10px;
+  background-color: orange;
+  border: none;
+  border-radius: 8px;
+}
